@@ -45,7 +45,7 @@ jobs:
 
   # The original Python agent, while it's kept as the reference.
   python-reference:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Python 3.9 (the minimum the README promises) has no build for newer images
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
